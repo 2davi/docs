@@ -115,6 +115,7 @@ defineConfig({
 
   markdown: {
     lineNumbers: true,
+    math: true,
     toc: { level: [2, 3] },
     theme: {
       light: 'github-dark-dimmed',
