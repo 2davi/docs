@@ -1,0 +1,86 @@
+<svg viewBox="0 0 784 652" xmlns="http://www.w3.org/2000/svg" font-family="'Pretendard Variable', Pretendard, -apple-system, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+  <filter id="soft" x="-8%" y="-8%" width="116%" height="116%">
+    <feDropShadow dx="0" dy="1.5" stdDeviation="2.2" flood-color="#000000" flood-opacity="0.10"/>
+  </filter>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#6b6258"/></marker>
+  <marker id="arrowS" markerWidth="10" markerHeight="10" refX="0.5" refY="4" orient="auto">
+    <path d="M8,0 L0,4 L8,8 Z" fill="#6b6258"/></marker>
+  <marker id="aAllow" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#3f8e70"/></marker>
+  <marker id="aDeny" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#c0584f"/></marker>
+  <marker id="aTerra" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#da7756"/></marker>
+</defs>
+<rect x="13" y="13" width="758" height="626" rx="16" stroke="#e2dcd2" stroke-width="1.5" fill="#fcfbf9" filter="url(#soft)"/>
+<text x="36" y="50" font-size="18.5" fill="#2b2722" font-weight="700" text-anchor="start">노드 압박 축출 흐름</text>
+<text x="36" y="70" font-size="12.5" fill="#6b6258" font-weight="normal" text-anchor="start">kubelet은 축출 신호를 주기적으로 확인하다 임계값에 닿으면 먼저 자원을 회수하고, 부족하면 Pod을 하나씩 축출한다</text>
+<rect x="44" y="88" width="352" height="44" rx="9" stroke="#e2dcd2" stroke-width="1.2" fill="#ffffff"/>
+<text x="220.0" y="106.3" font-size="12" fill="#2b2722" font-weight="700" text-anchor="middle">축출 신호 확인</text>
+<text x="220.0" y="121.4" font-size="9.5" fill="#6b6258" font-weight="normal" text-anchor="middle">memory.available · nodefs.available · pid.available 등</text>
+<rect x="420" y="88" width="328" height="44" rx="9" stroke="#e2dcd2" stroke-width="1" fill="#f1ede6"/>
+<text x="584.0" y="106.3" font-size="10.5" fill="#2b2722" font-weight="700" text-anchor="middle">모니터링 간격마다</text>
+<text x="584.0" y="120.9" font-size="9.5" fill="#6b6258" font-weight="normal" text-anchor="middle">housekeeping-interval, 기본 10초</text>
+<line x1="396" y1="110.0" x2="419" y2="110.0" stroke="#8a8076" stroke-width="1" stroke-dasharray="2 3"/>
+<line x1="220.0" y1="132" x2="220.0" y2="149" stroke="#6b6258" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="44" y="150" width="352" height="44" rx="9" stroke="#e2dcd2" stroke-width="1.2" fill="#ffffff"/>
+<text x="220.0" y="168.3" font-size="12" fill="#2b2722" font-weight="700" text-anchor="middle">임계값 충족 판정</text>
+<text x="220.0" y="183.4" font-size="9.5" fill="#6b6258" font-weight="normal" text-anchor="middle">소프트는 유예 기간 동안 유지될 때, 하드는 즉시</text>
+<rect x="420" y="150" width="328" height="44" rx="9" stroke="#e2dcd2" stroke-width="1" fill="#f1ede6"/>
+<text x="584.0" y="167.9" font-size="9.5" fill="#2b2722" font-weight="600" text-anchor="middle">evictionSoft · evictionSoftGracePeriod · evictionHard</text>
+<text x="584.0" y="182.9" font-size="9.5" fill="#6b6258" font-weight="normal" text-anchor="middle">하드 기본값은 하나만 바꿔도 나머지가 0</text>
+<line x1="396" y1="172.0" x2="419" y2="172.0" stroke="#8a8076" stroke-width="1" stroke-dasharray="2 3"/>
+<line x1="220.0" y1="194" x2="220.0" y2="211" stroke="#6b6258" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="44" y="212" width="352" height="44" rx="9" stroke="#e2dcd2" stroke-width="1.2" fill="#ffffff"/>
+<text x="220.0" y="230.3" font-size="12" fill="#2b2722" font-weight="700" text-anchor="middle">노드 컨디션 보고</text>
+<text x="220.0" y="245.4" font-size="9.5" fill="#6b6258" font-weight="normal" text-anchor="middle">MemoryPressure · DiskPressure · PIDPressure</text>
+<rect x="420" y="212" width="328" height="44" rx="9" stroke="#e2dcd2" stroke-width="1" fill="#f1ede6"/>
+<text x="584.0" y="230.1" font-size="10" fill="#2b2722" font-weight="600" text-anchor="middle">컨트롤 플레인이 NoSchedule 테인트로 바꿈</text>
+<text x="584.0" y="244.9" font-size="9.5" fill="#6b6258" font-weight="normal" text-anchor="middle">해제는 전환 기간(기본 5분)이 지난 뒤</text>
+<line x1="396" y1="234.0" x2="419" y2="234.0" stroke="#8a8076" stroke-width="1" stroke-dasharray="2 3"/>
+<line x1="220.0" y1="256" x2="220.0" y2="273" stroke="#6b6258" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="44" y="274" width="352" height="44" rx="9" stroke="#e2dcd2" stroke-width="1.2" fill="#ffffff"/>
+<text x="220.0" y="292.3" font-size="12" fill="#2b2722" font-weight="700" text-anchor="middle">노드 수준 자원 회수</text>
+<text x="220.0" y="307.4" font-size="9.5" fill="#6b6258" font-weight="normal" text-anchor="middle">죽은 Pod·컨테이너 정리, 사용하지 않는 이미지 삭제</text>
+<rect x="420" y="274" width="328" height="44" rx="9" stroke="#e2dcd2" stroke-width="1" fill="#f1ede6"/>
+<text x="584.0" y="292.1" font-size="10" fill="#2b2722" font-weight="600" text-anchor="middle">DiskPressure일 때</text>
+<text x="584.0" y="306.9" font-size="9.5" fill="#6b6258" font-weight="normal" text-anchor="middle">파일시스템 배치에 따라 회수 대상이 다름</text>
+<line x1="396" y1="296.0" x2="419" y2="296.0" stroke="#8a8076" stroke-width="1" stroke-dasharray="2 3"/>
+<line x1="220.0" y1="318" x2="220.0" y2="335" stroke="#6b6258" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="44" y="336" width="352" height="40" rx="9" stroke="#da7756" stroke-width="1.6" fill="#ffffff"/>
+<text x="220.0" y="360.1" font-size="11.5" fill="#2b2722" font-weight="700" text-anchor="middle">회수 뒤 신호 재확인</text>
+<line x1="396" y1="356" x2="419" y2="356" stroke="#3f8e70" stroke-width="1.4" marker-end="url(#aAllow)"/>
+<text x="402" y="349" font-size="9.5" fill="#3f8e70" font-weight="700" text-anchor="start">해소</text>
+<rect x="420" y="336" width="170" height="40" rx="9" stroke="#cfe6da" stroke-width="1" fill="#e8f3ee"/>
+<text x="505.0" y="360.0" font-size="11" fill="#3f8e70" font-weight="700" text-anchor="middle">축출 없이 끝남</text>
+<line x1="220.0" y1="376" x2="220.0" y2="397" stroke="#6b6258" stroke-width="1.4" marker-end="url(#arrow)"/>
+<text x="228.0" y="392" font-size="9.5" fill="#c0584f" font-weight="700" text-anchor="start">여전히 충족</text>
+<rect x="44" y="398" width="352" height="44" rx="9" stroke="#e2dcd2" stroke-width="1.2" fill="#ffffff"/>
+<text x="220.0" y="416.3" font-size="12" fill="#2b2722" font-weight="700" text-anchor="middle">Pod 선택</text>
+<text x="220.0" y="431.4" font-size="9.5" fill="#6b6258" font-weight="normal" text-anchor="middle">요청 초과 여부 → 우선순위 → 요청 대비 사용량</text>
+<rect x="420" y="398" width="328" height="44" rx="9" stroke="#e2dcd2" stroke-width="1" fill="#f1ede6"/>
+<text x="584.0" y="416.1" font-size="10" fill="#2b2722" font-weight="600" text-anchor="middle">중요 Pod은 축출하지 않음</text>
+<text x="584.0" y="430.9" font-size="9.5" fill="#6b6258" font-weight="normal" text-anchor="middle">스태틱 · 미러 · 시스템 중요 우선순위</text>
+<line x1="396" y1="420.0" x2="419" y2="420.0" stroke="#8a8076" stroke-width="1" stroke-dasharray="2 3"/>
+<line x1="220.0" y1="442" x2="220.0" y2="459" stroke="#6b6258" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="44" y="460" width="352" height="44" rx="9" stroke="#eed4cf" stroke-width="1" fill="#f8ebe8"/>
+<text x="220.0" y="478.3" font-size="12" fill="#c0584f" font-weight="700" text-anchor="middle">Pod 하나 축출</text>
+<text x="220.0" y="493.4" font-size="9.5" fill="#c0584f" font-weight="normal" text-anchor="middle">Failed 페이즈 · PDB 무시 · 소프트는 evictionMaxPodGracePeriod 이내</text>
+<rect x="420" y="460" width="328" height="44" rx="9" stroke="#e2dcd2" stroke-width="1" fill="#f1ede6"/>
+<text x="584.0" y="478.1" font-size="10" fill="#2b2722" font-weight="600" text-anchor="middle">한 주기에 Pod 하나</text>
+<text x="584.0" y="492.9" font-size="9.5" fill="#6b6258" font-weight="normal" text-anchor="middle">다음 주기에 신호를 다시 확인</text>
+<line x1="396" y1="482.0" x2="419" y2="482.0" stroke="#8a8076" stroke-width="1" stroke-dasharray="2 3"/>
+<path d="M44,482 L26,482 L26,110 L43,110" fill="none" stroke="#8a8076" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+<line x1="220.0" y1="504" x2="220.0" y2="521" stroke="#6b6258" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="44" y="522" width="352" height="44" rx="9" stroke="#cfe6da" stroke-width="1" fill="#e8f3ee"/>
+<text x="220.0" y="540.1" font-size="11.5" fill="#3f8e70" font-weight="700" text-anchor="middle">워크로드 컨트롤러가 대체 Pod 생성</text>
+<text x="220.0" y="555.4" font-size="9.5" fill="#3f8e70" font-weight="normal" text-anchor="middle">StatefulSet · Deployment 등</text>
+<rect x="420" y="522" width="328" height="44" rx="9" stroke="#eed4cf" stroke-width="1" fill="#f8ebe8"/>
+<text x="584.0" y="539.8" font-size="10.5" fill="#c0584f" font-weight="700" text-anchor="middle">kubelet보다 OOM이 먼저 오면</text>
+<text x="584.0" y="555.4" font-size="9.5" fill="#c0584f" font-weight="normal" text-anchor="middle">커널 oom_killer가 컨테이너 종료 · restartPolicy로 재시작</text>
+<line x1="36" y1="584" x2="748" y2="584" stroke="#e2dcd2" stroke-width="1"/>
+<text x="36" y="606" font-size="11.5" fill="#da7756" font-weight="700" text-anchor="start">노드 압박 축출은 PodDisruptionBudget을 따르지 않는다</text>
+<text x="36" y="626" font-size="11" fill="#6b6258" font-weight="normal" text-anchor="start">축출된 Pod은 Evicted 사유와 함께 Failed 페이즈로 남는다</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjMTE0Yzk1NS05ODAzLTQxZWEtOTU2Ni02YzI1NDVkMWRlNzIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaHc1VhLhasE2DX4Xg4lVoA8AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo3OWNiOTcwYy1lNmQ1LTRlYTgtOWY1Zi1jZWZmMTRiOWM5NTlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoHKCSYMkpDzwnIz3ia56HXgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggTxQvVOwFVOYvN9wpAHmVolFCQzW5UbciE0Kx8O2Dm8SkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaCQyEB1PB68bEpXqvpO9fmAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJMHTmQFVo/DVT7aemwyC47oDaRGEzFspLxGIH4W/2BeZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GScnZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmMxMTRjOTU1LTk4MDMtNDFlYS05NTY2LTZjMjU0NWQxZGU3Mi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjA2Y2I0ODMxLWRmZGMtNGNhZi04YmNmLTVmMWNjZmJkMTNkOXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBPFC9U7AVU5i833CkAeZWiUUJDNblRtyITQrHw7YObxKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggoLOdXdTCrAg/4LZW9IRQy/w0cspbs2IobHbpygmCypyiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggcz46XFW4saeZdLPaqNC0b1/uTnaVxA28qLBt3xRMQ5J0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQPwy42o2BDjrJ5IYzh4hxgsdmSc952EyKhRUyauI1GFmBya15zRYzQjo3EkekAC+NZLLZTc0KMQEI17BJXNDGfw=</c2pa:manifest></metadata></svg>

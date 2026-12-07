@@ -1,0 +1,84 @@
+<svg viewBox="0 0 784 410" xmlns="http://www.w3.org/2000/svg" font-family="'Pretendard Variable', Pretendard, -apple-system, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+  <filter id="soft" x="-8%" y="-8%" width="116%" height="116%">
+    <feDropShadow dx="0" dy="1.5" stdDeviation="2.2" flood-color="#000000" flood-opacity="0.10"/>
+  </filter>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#6b6258"/></marker>
+  <marker id="arrowS" markerWidth="10" markerHeight="10" refX="0.5" refY="4" orient="auto">
+    <path d="M8,0 L0,4 L8,8 Z" fill="#6b6258"/></marker>
+  <marker id="aAllow" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#3f8e70"/></marker>
+  <marker id="aDeny" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#c0584f"/></marker>
+  <marker id="aTerra" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#da7756"/></marker>
+</defs>
+<rect x="13" y="13" width="758" height="384" rx="16" stroke="#e2dcd2" stroke-width="1.5" fill="#fcfbf9" filter="url(#soft)"/>
+<text x="36" y="50" font-size="18.5" fill="#2b2722" font-weight="700" text-anchor="start">병렬 드레인과 PodDisruptionBudget</text>
+<text x="36" y="70" font-size="12.5" fill="#6b6258" font-weight="normal" text-anchor="start">레플리카 3개, minAvailable: 2인 StatefulSet의 Pod이 있는 노드 두 대를 동시에 드레인할 때의 진행 예</text>
+<line x1="36" y1="162" x2="748" y2="162" stroke="#e2dcd2" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="36" y1="230" x2="748" y2="230" stroke="#e2dcd2" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="103" y="124.8" font-size="12" fill="#2b2722" font-weight="700" text-anchor="middle">터미널 1</text>
+<text x="103" y="139.1" font-size="10" fill="#6b6258" font-weight="normal" text-anchor="middle" font-family="'D2Coding', 'D2Coding ligature', 'DejaVu Sans Mono', monospace">drain 노드 1</text>
+<text x="103" y="192.8" font-size="12" fill="#2b2722" font-weight="700" text-anchor="middle">터미널 2</text>
+<text x="103" y="207.1" font-size="10" fill="#6b6258" font-weight="normal" text-anchor="middle" font-family="'D2Coding', 'D2Coding ligature', 'DejaVu Sans Mono', monospace">drain 노드 2</text>
+<text x="103" y="260.8" font-size="12" fill="#2b2722" font-weight="700" text-anchor="middle">PDB 상태</text>
+<text x="103" y="275.1" font-size="10" fill="#6b6258" font-weight="normal" text-anchor="middle">허용 중단 수</text>
+<rect x="184" y="104" width="70" height="48" rx="9" stroke="#e2dcd2" stroke-width="1.2" fill="#ffffff"/>
+<text x="219.0" y="124.0" font-size="11" fill="#2b2722" font-weight="700" text-anchor="middle" font-family="'D2Coding', 'D2Coding ligature', 'DejaVu Sans Mono', monospace">cordon</text>
+<text x="219.0" y="139.6" font-size="10" fill="#6b6258" font-weight="normal" text-anchor="middle">노드 1</text>
+<rect x="184" y="172" width="70" height="48" rx="9" stroke="#e2dcd2" stroke-width="1.2" fill="#ffffff"/>
+<text x="219.0" y="192.0" font-size="11" fill="#2b2722" font-weight="700" text-anchor="middle" font-family="'D2Coding', 'D2Coding ligature', 'DejaVu Sans Mono', monospace">cordon</text>
+<text x="219.0" y="207.6" font-size="10" fill="#6b6258" font-weight="normal" text-anchor="middle">노드 2</text>
+<rect x="184" y="240" width="70" height="48" rx="9" stroke="#e2dcd2" stroke-width="1" fill="#f1ede6"/>
+<text x="219.0" y="260.2" font-size="13" fill="#2b2722" font-weight="700" text-anchor="middle">1</text>
+<text x="219.0" y="276.1" font-size="10" fill="#6b6258" font-weight="normal" text-anchor="middle">정상 3</text>
+<rect x="264" y="104" width="108" height="48" rx="9" stroke="#cfe6da" stroke-width="1" fill="#e8f3ee"/>
+<text x="318.0" y="124.0" font-size="11" fill="#3f8e70" font-weight="700" text-anchor="middle">web-0 축출</text>
+<text x="318.0" y="139.8" font-size="10.5" fill="#3f8e70" font-weight="700" text-anchor="middle">200 OK</text>
+<rect x="264" y="172" width="108" height="48" rx="9" stroke="#eed4cf" stroke-width="1" fill="#f8ebe8"/>
+<text x="318.0" y="192.0" font-size="11" fill="#c0584f" font-weight="700" text-anchor="middle">web-1 축출</text>
+<text x="318.0" y="207.8" font-size="10.5" fill="#c0584f" font-weight="700" text-anchor="middle">429</text>
+<rect x="264" y="240" width="108" height="48" rx="9" stroke="#e2dcd2" stroke-width="1" fill="#f1ede6"/>
+<text x="318.0" y="260.2" font-size="13" fill="#2b2722" font-weight="700" text-anchor="middle">0</text>
+<text x="318.0" y="276.1" font-size="10" fill="#6b6258" font-weight="normal" text-anchor="middle">web-0 승인</text>
+<rect x="382" y="104" width="112" height="48" rx="9" stroke="#e2dcd2" stroke-width="1.2" fill="#ffffff"/>
+<text x="438.0" y="124.0" font-size="11" fill="#2b2722" font-weight="700" text-anchor="middle">web-0 삭제 대기</text>
+<text x="438.0" y="139.6" font-size="10" fill="#6b6258" font-weight="normal" text-anchor="middle">이후 드레인 완료</text>
+<rect x="382" y="172" width="112" height="48" rx="9" stroke="#eed4cf" stroke-width="1" fill="#f8ebe8"/>
+<text x="438.0" y="192.0" font-size="11" fill="#c0584f" font-weight="700" text-anchor="middle">5초마다 재시도</text>
+<text x="438.0" y="207.6" font-size="10" fill="#c0584f" font-weight="normal" text-anchor="middle">429 반복</text>
+<rect x="382" y="240" width="112" height="48" rx="9" stroke="#e2dcd2" stroke-width="1" fill="#f1ede6"/>
+<text x="438.0" y="260.2" font-size="13" fill="#2b2722" font-weight="700" text-anchor="middle">0</text>
+<text x="438.0" y="276.1" font-size="10" fill="#6b6258" font-weight="normal" text-anchor="middle">web-0 교체 중</text>
+<rect x="504" y="172" width="136" height="48" rx="9" stroke="#cfe6da" stroke-width="1" fill="#e8f3ee"/>
+<text x="572.0" y="192.0" font-size="11" fill="#3f8e70" font-weight="700" text-anchor="middle">재시도</text>
+<text x="572.0" y="207.8" font-size="10.5" fill="#3f8e70" font-weight="700" text-anchor="middle">200 OK</text>
+<rect x="504" y="240" width="136" height="48" rx="9" stroke="#e2dcd2" stroke-width="1" fill="#f1ede6"/>
+<text x="572.0" y="260.2" font-size="13" fill="#2b2722" font-weight="700" text-anchor="middle">1 → 0</text>
+<text x="572.0" y="276.1" font-size="10" fill="#6b6258" font-weight="normal" text-anchor="middle">web-0 정상 뒤 web-1 승인</text>
+<rect x="650" y="172" width="98" height="48" rx="9" stroke="#e2dcd2" stroke-width="1.2" fill="#ffffff"/>
+<text x="699.0" y="192.0" font-size="11" fill="#2b2722" font-weight="700" text-anchor="middle">web-1 삭제 대기</text>
+<text x="699.0" y="207.6" font-size="10" fill="#6b6258" font-weight="normal" text-anchor="middle">이후 드레인 완료</text>
+<rect x="650" y="240" width="98" height="48" rx="9" stroke="#e2dcd2" stroke-width="1" fill="#f1ede6"/>
+<text x="699.0" y="260.2" font-size="13" fill="#2b2722" font-weight="700" text-anchor="middle">0 → 1</text>
+<text x="699.0" y="276.1" font-size="10" fill="#6b6258" font-weight="normal" text-anchor="middle">web-1 교체 뒤 회복</text>
+<line x1="254" y1="128.0" x2="263" y2="128.0" stroke="#6b6258" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="372" y1="128.0" x2="381" y2="128.0" stroke="#6b6258" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="254" y1="196.0" x2="263" y2="196.0" stroke="#6b6258" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="372" y1="196.0" x2="381" y2="196.0" stroke="#6b6258" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="494" y1="196.0" x2="503" y2="196.0" stroke="#6b6258" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="640" y1="196.0" x2="649" y2="196.0" stroke="#6b6258" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="184" y1="306" x2="748" y2="306" stroke="#8a8076" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="184" y1="301" x2="184" y2="311" stroke="#8a8076" stroke-width="1.4"/>
+<text x="184" y="324" font-size="10" fill="#8a8076" font-weight="700" text-anchor="start">동시 실행</text>
+<line x1="264" y1="301" x2="264" y2="311" stroke="#8a8076" stroke-width="1.4"/>
+<text x="264" y="324" font-size="10" fill="#8a8076" font-weight="700" text-anchor="start">축출 요청</text>
+<line x1="504" y1="301" x2="504" y2="311" stroke="#8a8076" stroke-width="1.4"/>
+<text x="504" y="324" font-size="10" fill="#8a8076" font-weight="700" text-anchor="start">예산 회복</text>
+<text x="748" y="298" font-size="10" fill="#8a8076" font-weight="700" text-anchor="end">시간</text>
+<line x1="36" y1="338" x2="748" y2="338" stroke="#e2dcd2" stroke-width="1"/>
+<text x="36" y="362" font-size="11.5" fill="#da7756" font-weight="700" text-anchor="start">어느 시점에든 사용할 수 없는 레플리카는 1개(replicas - minAvailable)를 넘지 않는다</text>
+<text x="36" y="384" font-size="11" fill="#6b6258" font-weight="normal" text-anchor="start">먼저 축출을 요청한 쪽이 승인된다. 요청 순서가 바뀌면 두 터미널의 역할도 바뀐다.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplYmM4MGI4Yy04ZjAzLTQ4NDItODRiMS02MDNjYWZjMjAwZGMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNUNjM68V6tl4yUIf2h20BkAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozZTljMWVhMy05NjNkLTRjOGUtODIwMy00MjBjNGMwNTcxNDJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNozahfrR8RWMAsX4uZtvGFGAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggS+K+s7A4F0z09foKpVqUUc/1omLubGDu6BglixXyE9CkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDjZIhl9Mb1eM66aixVnkHUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIIWJ1uUVTygrAAsUw+TXAukoqd5YuBSDHUHXqxFao1HPZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSPeZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmViYzgwYjhjLThmMDMtNDg0Mi04NGIxLTYwM2NhZmMyMDBkYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmE1ZjU1MzI5LWU3M2EtNDM2OS1hM2VlLTIxMTc4YWQzZDdkNXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBL4r6zsDgXTPT1+gqlWpRRz/WiYu5sYO7oGCWLFfIT0KJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggUn72UtX40lsumNQwR4JRDFaLUmeC6IyGKWPPTm3Q4oKiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggf7KZ15hHGC9wHKomHcLFvLYHxnqFacx99/+LL3No7oV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQC/QLkr5YMeSe05kH27+KEHm+06BOyj91XXVXG+Qj4Y+F1C0VmhJ3WaXHpwrM/fIjUqdAzGVJLtEER4gAEQ687k=</c2pa:manifest></metadata></svg>

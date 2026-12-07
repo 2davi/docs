@@ -1,0 +1,84 @@
+<svg viewBox="0 0 784 640" xmlns="http://www.w3.org/2000/svg" font-family="'Pretendard Variable', Pretendard, -apple-system, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+  <filter id="soft" x="-8%" y="-8%" width="116%" height="116%">
+    <feDropShadow dx="0" dy="1.5" stdDeviation="2.2" flood-color="#000000" flood-opacity="0.10"/>
+  </filter>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#6b6258"/></marker>
+  <marker id="arrowS" markerWidth="10" markerHeight="10" refX="0.5" refY="4" orient="auto">
+    <path d="M8,0 L0,4 L8,8 Z" fill="#6b6258"/></marker>
+  <marker id="aAllow" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#3f8e70"/></marker>
+  <marker id="aDeny" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#c0584f"/></marker>
+  <marker id="aTerra" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#da7756"/></marker>
+</defs>
+<rect x="13" y="13" width="758" height="614" rx="16" stroke="#e2dcd2" stroke-width="1.5" fill="#fcfbf9" filter="url(#soft)"/>
+<text x="36" y="50" font-size="18.5" fill="#2b2722" font-weight="700" text-anchor="start">드레인의 Pod 처리 판정</text>
+<text x="36" y="70" font-size="12.5" fill="#6b6258" font-weight="normal" text-anchor="start">노드를 스케줄링 불가로 표시한 뒤 노드의 Pod을 위에서부터 판정하고, 통과한 Pod만 축출하거나 삭제한다</text>
+<rect x="36" y="92" width="220" height="46" rx="9" stroke="#da7756" stroke-width="1.6" fill="#ffffff"/>
+<text x="146.0" y="111.3" font-size="12" fill="#2b2722" font-weight="700" text-anchor="middle">스케줄링 불가로 표시</text>
+<text x="146.0" y="126.6" font-size="10" fill="#6b6258" font-weight="normal" text-anchor="middle">cordon · 새 Pod 배치 차단</text>
+<line x1="146" y1="138" x2="146" y2="199" stroke="#6b6258" stroke-width="1.4" marker-end="url(#arrow)"/>
+<text x="379.0" y="186" font-size="11" fill="#6b6258" font-weight="700" text-anchor="middle">옵션을 주지 않으면</text>
+<text x="623.0" y="186" font-size="11" fill="#6b6258" font-weight="700" text-anchor="middle">옵션을 주면</text>
+<rect x="36" y="200" width="220" height="48" rx="9" stroke="#e2dcd2" stroke-width="1.2" fill="#ffffff"/>
+<text x="146.0" y="228.1" font-size="11.5" fill="#2b2722" font-weight="700" text-anchor="middle">DaemonSet이 관리하는 Pod</text>
+<line x1="256" y1="224.0" x2="289" y2="224.0" stroke="#6b6258" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="290" y="200" width="178" height="48" rx="9" stroke="#eed4cf" stroke-width="1" fill="#f8ebe8"/>
+<text x="379.0" y="220.1" font-size="11.5" fill="#c0584f" font-weight="700" text-anchor="middle">드레인 거부</text>
+<text x="379.0" y="235.6" font-size="10" fill="#c0584f" font-weight="normal" text-anchor="middle">Pod 처리 없이 중단</text>
+<line x1="468" y1="224.0" x2="497" y2="224.0" stroke="#8a8076" stroke-width="1.2" stroke-dasharray="3 3" marker-end="url(#arrow)"/>
+<rect x="498" y="200" width="250" height="48" rx="9" stroke="#e2dcd2" stroke-width="1" fill="#f1ede6"/>
+<text x="623.0" y="220.0" font-size="11" fill="#6b6258" font-weight="700" text-anchor="middle" font-family="'D2Coding', 'D2Coding ligature', 'DejaVu Sans Mono', monospace">--ignore-daemonsets</text>
+<text x="623.0" y="235.6" font-size="10" fill="#6b6258" font-weight="normal" text-anchor="middle">건너뜀 · 노드에 남아 계속 실행</text>
+<rect x="36" y="270" width="220" height="48" rx="9" stroke="#e2dcd2" stroke-width="1.2" fill="#ffffff"/>
+<text x="146.0" y="290.1" font-size="11.5" fill="#2b2722" font-weight="700" text-anchor="middle">미러 Pod</text>
+<text x="146.0" y="305.6" font-size="10" fill="#6b6258" font-weight="normal" text-anchor="middle">스태틱 Pod의 API 객체</text>
+<line x1="256" y1="294.0" x2="289" y2="294.0" stroke="#6b6258" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="290" y="270" width="458" height="48" rx="9" stroke="#e2dcd2" stroke-width="1" fill="#f1ede6"/>
+<text x="519.0" y="290.1" font-size="11.5" fill="#6b6258" font-weight="700" text-anchor="middle">항상 건너뜀</text>
+<text x="519.0" y="305.6" font-size="10" fill="#6b6258" font-weight="normal" text-anchor="middle">API 서버로 삭제할 수 없어 옵션과 관계없이 제외</text>
+<rect x="36" y="340" width="220" height="48" rx="9" stroke="#e2dcd2" stroke-width="1.2" fill="#ffffff"/>
+<text x="146.0" y="368.1" font-size="11.5" fill="#2b2722" font-weight="700" text-anchor="middle">emptyDir을 쓰는 Pod</text>
+<line x1="256" y1="364.0" x2="289" y2="364.0" stroke="#6b6258" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="290" y="340" width="178" height="48" rx="9" stroke="#eed4cf" stroke-width="1" fill="#f8ebe8"/>
+<text x="379.0" y="360.1" font-size="11.5" fill="#c0584f" font-weight="700" text-anchor="middle">드레인 거부</text>
+<text x="379.0" y="375.6" font-size="10" fill="#c0584f" font-weight="normal" text-anchor="middle">Pod 처리 없이 중단</text>
+<line x1="468" y1="364.0" x2="497" y2="364.0" stroke="#8a8076" stroke-width="1.2" stroke-dasharray="3 3" marker-end="url(#arrow)"/>
+<rect x="498" y="340" width="250" height="48" rx="9" stroke="#cfe6da" stroke-width="1" fill="#e8f3ee"/>
+<text x="623.0" y="360.0" font-size="11" fill="#3f8e70" font-weight="700" text-anchor="middle" font-family="'D2Coding', 'D2Coding ligature', 'DejaVu Sans Mono', monospace">--delete-emptydir-data</text>
+<text x="623.0" y="375.6" font-size="10" fill="#3f8e70" font-weight="normal" text-anchor="middle">통과 · emptyDir 데이터는 삭제됨</text>
+<rect x="36" y="410" width="220" height="48" rx="9" stroke="#e2dcd2" stroke-width="1.2" fill="#ffffff"/>
+<text x="146.0" y="438.1" font-size="11.5" fill="#2b2722" font-weight="700" text-anchor="middle">컨트롤러가 없는 Pod</text>
+<line x1="256" y1="434.0" x2="289" y2="434.0" stroke="#6b6258" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="290" y="410" width="178" height="48" rx="9" stroke="#eed4cf" stroke-width="1" fill="#f8ebe8"/>
+<text x="379.0" y="430.1" font-size="11.5" fill="#c0584f" font-weight="700" text-anchor="middle">드레인 거부</text>
+<text x="379.0" y="445.6" font-size="10" fill="#c0584f" font-weight="normal" text-anchor="middle">Pod 처리 없이 중단</text>
+<line x1="468" y1="434.0" x2="497" y2="434.0" stroke="#8a8076" stroke-width="1.2" stroke-dasharray="3 3" marker-end="url(#arrow)"/>
+<rect x="498" y="410" width="250" height="48" rx="9" stroke="#cfe6da" stroke-width="1" fill="#e8f3ee"/>
+<text x="623.0" y="430.0" font-size="11" fill="#3f8e70" font-weight="700" text-anchor="middle" font-family="'D2Coding', 'D2Coding ligature', 'DejaVu Sans Mono', monospace">--force</text>
+<text x="623.0" y="445.6" font-size="10" fill="#3f8e70" font-weight="normal" text-anchor="middle">통과 · 다시 만들어지지 않음</text>
+<line x1="146" y1="248" x2="146" y2="269" stroke="#6b6258" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="146" y1="318" x2="146" y2="339" stroke="#6b6258" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="146" y1="388" x2="146" y2="409" stroke="#6b6258" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="146" y1="458" x2="146" y2="479" stroke="#6b6258" stroke-width="1.4" marker-end="url(#arrow)"/>
+<text x="154" y="262" font-size="9.5" fill="#8a8076" font-weight="600" text-anchor="start">조건에 맞지 않으면 아래로</text>
+<path d="M623.0,388 L623.0,399 L152,399" fill="none" stroke="#3f8e70" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#aAllow)"/>
+<path d="M623.0,458 L623.0,469 L152,469" fill="none" stroke="#3f8e70" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#aAllow)"/>
+<rect x="36" y="480" width="220" height="44" rx="9" stroke="#cfe6da" stroke-width="1" fill="#e8f3ee"/>
+<text x="146.0" y="498.3" font-size="12" fill="#3f8e70" font-weight="700" text-anchor="middle">처리 대상</text>
+<text x="146.0" y="513.6" font-size="10" fill="#3f8e70" font-weight="normal" text-anchor="middle">모든 판정을 통과한 Pod</text>
+<line x1="256" y1="502" x2="272" y2="502" stroke="#6b6258" stroke-width="1.4"/>
+<line x1="272" y1="493" x2="272" y2="535" stroke="#6b6258" stroke-width="1.4"/>
+<line x1="272" y1="493" x2="289" y2="493" stroke="#3f8e70" stroke-width="1.4" marker-end="url(#aAllow)"/>
+<line x1="272" y1="535" x2="289" y2="535" stroke="#6b6258" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="290" y="476" width="458" height="34" rx="9" stroke="#cfe6da" stroke-width="1" fill="#e8f3ee"/>
+<text x="519.0" y="497.0" font-size="11" fill="#3f8e70" font-weight="700" text-anchor="middle">축출 API로 축출 · PodDisruptionBudget을 지킨다</text>
+<rect x="290" y="518" width="458" height="34" rx="9" stroke="#e2dcd2" stroke-width="1" fill="#f1ede6"/>
+<text x="519.0" y="539.0" font-size="11" fill="#2b2722" font-weight="700" text-anchor="middle">DELETE로 삭제 · --disable-eviction이나 축출 미지원일 때, PDB 확인 안 함</text>
+<line x1="36" y1="570" x2="748" y2="570" stroke="#e2dcd2" stroke-width="1"/>
+<text x="36" y="594" font-size="11.5" fill="#da7756" font-weight="700" text-anchor="start">거부가 하나라도 나오면 그 노드의 Pod은 하나도 처리하지 않으며, 노드는 스케줄링 불가 상태로 남는다</text>
+<text x="36" y="616" font-size="11" fill="#6b6258" font-weight="normal" text-anchor="start">실행을 마친(Succeeded·Failed) Pod은 DaemonSet·emptyDir·컨트롤러 판정을 그대로 통과한다</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmZWFiNTdiZi1lNDRlLTQ0YzktOTIzNC1lMjRhMWIzYjRiOTUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaBkESqwiZlvxak76gY6NbewAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5MmYyZDg2ZC05MzM2LTRkY2EtYjNiYi0zODQ4NjA0OGJjNDNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoIBg9gH0jNHEsUb9NL5LDXgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg8hiUiYcrC/B5XnnFpUh5qZynk7BvaY46wkuEOiqjJYukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaOX+LFncN4pDwI9UD8Gqx1YAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIP1bwxcwuXBHIBg+eIVWqHzAA3xI8I0ut47eGMQRTYtqZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSYXZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmZlYWI1N2JmLWU0NGUtNDRjOS05MjM0LWUyNGExYjNiNGI5NS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjRhNjcwMzdlLWIwMjgtNGU2Ny04ZjkxLWY2YzVhMzM0NmEyM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDyGJSJhysL8HleecWlSHmpnKeTsG9pjjrCS4Q6KqMli6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggf7m1M4C6ySoUFAgKqzEAgU5O5v/+qMBjEVS5eyiICsmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg/Bw3d6mYueBCyWrPZi7RPen4IW2mxeyrdF5lqVB7f/h0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCMpypiN1VHbhVpDzwxS/PHPchXogyEyNx2nwOtpnvP+7CKVhOFjI/Fsf1U4IVVu4TvUzgdC/29p7cymK+Htprs=</c2pa:manifest></metadata></svg>

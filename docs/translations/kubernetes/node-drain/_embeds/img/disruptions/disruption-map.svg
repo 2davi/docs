@@ -1,0 +1,62 @@
+<svg viewBox="0 0 790 520" xmlns="http://www.w3.org/2000/svg" font-family="'Pretendard Variable', Pretendard, -apple-system, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+<defs>
+  <filter id="soft" x="-8%" y="-8%" width="116%" height="116%">
+    <feDropShadow dx="0" dy="1.5" stdDeviation="2.2" flood-color="#000000" flood-opacity="0.10"/>
+  </filter>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#6b6258"/></marker>
+  <marker id="arrowS" markerWidth="10" markerHeight="10" refX="0.5" refY="4" orient="auto">
+    <path d="M8,0 L0,4 L8,8 Z" fill="#6b6258"/></marker>
+  <marker id="aAllow" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#3f8e70"/></marker>
+  <marker id="aDeny" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#c0584f"/></marker>
+  <marker id="aTerra" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#da7756"/></marker>
+</defs>
+<rect x="13" y="13" width="764" height="494" rx="16" stroke="#e2dcd2" stroke-width="1.5" fill="#fcfbf9" filter="url(#soft)"/>
+<text x="36" y="52" font-size="18.5" fill="#2b2722" font-weight="700" text-anchor="start">중단의 분류와 PodDisruptionBudget의 통제 경계</text>
+<text x="36" y="72" font-size="12.5" fill="#6b6258" font-weight="normal" text-anchor="start">PDB가 막을 수 있는 것은 자발적 중단 전체가 아니라, 축출 API를 거치는 중단뿐이다</text>
+<rect x="40" y="96" width="236" height="300" rx="12" stroke="#cc5b53" stroke-width="1.4" fill="#fbeae8"/>
+<text x="56" y="124" font-size="13.5" fill="#cc5b53" font-weight="700" text-anchor="start">비자발적 중단</text>
+<text x="56" y="142" font-size="10.5" fill="#8a8076" font-weight="normal" text-anchor="start" font-family="'D2Coding', 'D2Coding ligature', 'DejaVu Sans Mono', monospace">involuntary</text>
+<circle cx="62" cy="162" r="2.6" fill="#cc5b53"/>
+<text x="72" y="166" font-size="11.2" fill="#2b2722" font-weight="normal" text-anchor="start">노드 물리 머신의 하드웨어 장애</text>
+<circle cx="62" cy="186" r="2.6" fill="#cc5b53"/>
+<text x="72" y="190" font-size="11.2" fill="#2b2722" font-weight="normal" text-anchor="start">관리자의 실수로 인한 VM 삭제</text>
+<circle cx="62" cy="210" r="2.6" fill="#cc5b53"/>
+<text x="72" y="214" font-size="11.2" fill="#2b2722" font-weight="normal" text-anchor="start">클라우드·하이퍼바이저 장애</text>
+<circle cx="62" cy="234" r="2.6" fill="#cc5b53"/>
+<text x="72" y="238" font-size="11.2" fill="#2b2722" font-weight="normal" text-anchor="start">커널 패닉</text>
+<circle cx="62" cy="258" r="2.6" fill="#cc5b53"/>
+<text x="72" y="262" font-size="11.2" fill="#2b2722" font-weight="normal" text-anchor="start">네트워크 분단으로 노드 이탈</text>
+<circle cx="62" cy="282" r="2.6" fill="#cc5b53"/>
+<text x="72" y="286" font-size="11.2" fill="#2b2722" font-weight="normal" text-anchor="start">노드 자원 부족에 따른 축출</text>
+<rect x="54" y="328" width="208" height="52" rx="8" stroke="#eed4cf" stroke-width="1" fill="#f8ebe8"/>
+<text x="158.0" y="349" font-size="11.5" fill="#c0584f" font-weight="700" text-anchor="middle">PDB로 막을 수 없다</text>
+<text x="158.0" y="367" font-size="10.5" fill="#6b6258" font-weight="normal" text-anchor="middle">다만 예산에서는 차감된다</text>
+<rect x="322" y="96" width="428" height="300" rx="12" stroke="#e0a64e" stroke-width="1.4" fill="#fdf3e3"/>
+<text x="338" y="124" font-size="13.5" fill="#e0a64e" font-weight="700" text-anchor="start">자발적 중단</text>
+<text x="338" y="142" font-size="10.5" fill="#8a8076" font-weight="normal" text-anchor="start" font-family="'D2Coding', 'D2Coding ligature', 'DejaVu Sans Mono', monospace">voluntary</text>
+<rect x="336" y="156" width="400" height="108" rx="9" stroke="#cfe6da" stroke-width="1.2" fill="#e8f3ee"/>
+<text x="348" y="178" font-size="11.8" fill="#3f8e70" font-weight="700" text-anchor="start">축출 API를 호출하는 경로</text>
+<circle cx="354" cy="196" r="2.6" fill="#3f8e70"/>
+<text x="364" y="200" font-size="11.0" fill="#2b2722" font-weight="normal" text-anchor="start">kubectl drain (노드 수리·업그레이드)</text>
+<circle cx="354" cy="217" r="2.6" fill="#3f8e70"/>
+<text x="364" y="221" font-size="11.0" fill="#2b2722" font-weight="normal" text-anchor="start">클러스터 축소를 위한 노드 드레인</text>
+<circle cx="354" cy="238" r="2.6" fill="#3f8e70"/>
+<text x="364" y="242" font-size="11.0" fill="#2b2722" font-weight="normal" text-anchor="start">자리를 비우기 위한 Pod 제거</text>
+<text x="348" y="258" font-size="10.8" fill="#3f8e70" font-weight="600" text-anchor="start">PodDisruptionBudget 심사를 받는다</text>
+<rect x="336" y="276" width="400" height="104" rx="9" stroke="#eed4cf" stroke-width="1.2" fill="#f8ebe8"/>
+<text x="348" y="298" font-size="11.8" fill="#c0584f" font-weight="700" text-anchor="start">축출 API를 건너뛰는 경로</text>
+<circle cx="354" cy="316" r="2.6" fill="#c0584f"/>
+<text x="364" y="320" font-size="11.0" fill="#2b2722" font-weight="normal" text-anchor="start">Deployment 등 컨트롤러 자체를 삭제</text>
+<circle cx="354" cy="337" r="2.6" fill="#c0584f"/>
+<text x="364" y="341" font-size="11.0" fill="#2b2722" font-weight="normal" text-anchor="start">Pod을 직접 삭제 (kubectl delete pod)</text>
+<circle cx="354" cy="358" r="2.6" fill="#c0584f"/>
+<text x="364" y="362" font-size="11.0" fill="#2b2722" font-weight="normal" text-anchor="start">Pod 템플릿 갱신에 따른 롤링 업데이트</text>
+<text x="348" y="374" font-size="10.8" fill="#c0584f" font-weight="600" text-anchor="start">PodDisruptionBudget을 우회한다</text>
+<rect x="40" y="418" width="710" height="62" rx="10" stroke="#e2dcd2" stroke-width="1.2" fill="#f1ede6"/>
+<text x="58" y="444" font-size="11.8" fill="#da7756" font-weight="700" text-anchor="start">판정 기준</text>
+<text x="58" y="464" font-size="11.3" fill="#2b2722" font-weight="normal" text-anchor="start">자발적인가 아닌가가 아니라, 그 동작이 축출 API를 거치는가가 PDB 적용 여부를 가른다.</text>
+</svg>
