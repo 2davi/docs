@@ -56,7 +56,7 @@ function setupCopyButtons() {
 
 // glob 경로: 이 파일(docs/.vitepress/theme/components/) 기준 상대 경로
 // ../../../ → docs/ 이므로 docs/notes/**/*.md 를 가리킴
-const mdFiles = import.meta.glob('../../../notes/**/*.md', { query: '?raw', import: 'default' })
+const mdFiles = import.meta.glob(['../../../notes/**/*.md', '../../../deep-dive/**/*.md'], { query: '?raw', import: 'default' })
 
 // ── Props ─────────────────────────────────────────────────────
 const props = defineProps({
