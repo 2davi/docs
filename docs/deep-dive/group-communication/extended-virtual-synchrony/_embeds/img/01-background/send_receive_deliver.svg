@@ -1,0 +1,83 @@
+<svg viewBox="0 0 760 558" xmlns="http://www.w3.org/2000/svg" font-family="'Pretendard Variable', Pretendard, -apple-system, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+  <filter id="soft" x="-8%" y="-8%" width="116%" height="116%">
+    <feDropShadow dx="0" dy="1.5" stdDeviation="2.2" flood-color="#000000" flood-opacity="0.10"/>
+  </filter>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#6b6258"/></marker>
+  <marker id="arrowS" markerWidth="10" markerHeight="10" refX="0.5" refY="4" orient="auto">
+    <path d="M8,0 L0,4 L8,8 Z" fill="#6b6258"/></marker>
+  <marker id="aAllow" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#3f8e70"/></marker>
+  <marker id="aDeny" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#c0584f"/></marker>
+  <marker id="aTerra" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#da7756"/></marker>
+</defs>
+<rect x="13" y="13" width="734" height="532" rx="16" stroke="#e2dcd2" stroke-width="1.5" fill="#fcfbf9" filter="url(#soft)"/>
+<text x="40" y="52" font-size="18.5" fill="#2b2722" font-weight="700" text-anchor="start">보낸 메시지는 그룹 통신 계층에서 수신되고 애플리케이션에 전달된다</text>
+<text x="40" y="72" font-size="12.5" fill="#6b6258" font-weight="normal" text-anchor="start">프로세스 그룹 {p, q, r}에서 p가 메시지 m을 보내는 경우. 보낸 p 자신도 m을 받는다</text>
+<defs>
+  <marker id="mMd" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="0" refY="4.5" orient="auto">
+    <path d="M0,0 L10,4.5 L0,9 Z" fill="#6b6258"/></marker>
+  <marker id="mHv" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="0" refY="6" orient="auto">
+    <path d="M0,0 L13,6 L0,12 Z" fill="#da7756"/></marker>
+</defs>
+<rect x="40.0" y="92.0" width="680.0" height="250.0" rx="14" fill="none" stroke="#8a8076" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="56" y="116" font-size="13" fill="#2b2722" font-weight="700" text-anchor="start">프로세스 그룹 {p, q, r}</text>
+<text x="704" y="116" font-size="12" fill="#6b6258" font-weight="normal" text-anchor="end">하나의 주소처럼 다루는 프로세스 집합</text>
+<rect x="60.0" y="128.0" width="192.0" height="200.0" rx="12" fill="#ffffff" stroke="#6b6258" stroke-width="1.3"/>
+<text x="76" y="152" font-size="14" fill="#2b2722" font-weight="700" text-anchor="start">p</text>
+<text x="94" y="151" font-size="11.5" fill="#6b6258" font-weight="normal" text-anchor="start">보낸 p 자신도 받는다</text>
+<rect x="74.0" y="164.0" width="164.0" height="46.0" rx="9" fill="#fbfaf7" stroke="#d9d1c5" stroke-width="1.3"/>
+<rect x="74.0" y="256.0" width="164.0" height="46.0" rx="9" fill="#f1ede6" stroke="#d9d1c5" stroke-width="1.3"/>
+<text x="156" y="191" font-size="12" fill="#2b2722" font-weight="600" text-anchor="middle">애플리케이션</text>
+<text x="146" y="283" font-size="12" fill="#2b2722" font-weight="600" text-anchor="middle">그룹 통신 계층</text>
+<rect x="196" y="268" width="28" height="22" rx="6" fill="#ffffff" stroke="#6b6258" stroke-width="1.3"/>
+<text x="210" y="283.5" font-size="12.5" fill="#2b2722" font-weight="700" text-anchor="middle">m</text>
+<line x1="210" y1="382" x2="210" y2="304" stroke="#2b2722" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="218" y="366" font-size="12" fill="#2b2722" font-weight="700" text-anchor="start">받는다(수신)</text>
+<line x1="210" y1="254" x2="210" y2="212" stroke="#2b2722" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="202" y="238" font-size="12" fill="#2b2722" font-weight="700" text-anchor="end">전달한다</text>
+<rect x="86" y="176" width="28" height="22" rx="6" fill="#ffffff" stroke="#6b6258" stroke-width="1.3"/>
+<text x="100" y="191.5" font-size="12.5" fill="#2b2722" font-weight="700" text-anchor="middle">m</text>
+<line x1="100" y1="199" x2="100" y2="254" stroke="#2b2722" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="108" y="238" font-size="12" fill="#2b2722" font-weight="700" text-anchor="start">보낸다</text>
+<line x1="100" y1="302" x2="100" y2="382" stroke="#2b2722" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="108" y="366" font-size="12" fill="#6b6258" font-weight="normal" text-anchor="start">멀티캐스트</text>
+<rect x="284.0" y="128.0" width="192.0" height="200.0" rx="12" fill="#ffffff" stroke="#6b6258" stroke-width="1.3"/>
+<text x="300" y="152" font-size="14" fill="#2b2722" font-weight="700" text-anchor="start">q</text>
+<text x="318" y="151" font-size="11.5" fill="#6b6258" font-weight="normal" text-anchor="start">앞선 메시지 뒤에 전달한다</text>
+<rect x="298.0" y="164.0" width="164.0" height="46.0" rx="9" fill="#fbfaf7" stroke="#d9d1c5" stroke-width="1.3"/>
+<rect x="298.0" y="256.0" width="164.0" height="46.0" rx="9" fill="#f1ede6" stroke="#d9d1c5" stroke-width="1.3"/>
+<text x="380" y="191" font-size="12" fill="#2b2722" font-weight="600" text-anchor="middle">애플리케이션</text>
+<text x="370" y="283" font-size="12" fill="#2b2722" font-weight="600" text-anchor="middle">그룹 통신 계층</text>
+<rect x="420" y="268" width="28" height="22" rx="6" fill="#ffffff" stroke="#6b6258" stroke-width="1.3" stroke-dasharray="3 2.5"/>
+<text x="434" y="283.5" font-size="12.5" fill="#2b2722" font-weight="700" text-anchor="middle">m</text>
+<line x1="434" y1="382" x2="434" y2="304" stroke="#2b2722" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="442" y="366" font-size="12" fill="#2b2722" font-weight="700" text-anchor="start">받는다(수신)</text>
+<line x1="434" y1="254" x2="434" y2="212" stroke="#2b2722" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="426" y="238" font-size="12" fill="#2b2722" font-weight="700" text-anchor="end">전달한다</text>
+<rect x="508.0" y="128.0" width="192.0" height="200.0" rx="12" fill="#ffffff" stroke="#6b6258" stroke-width="1.3"/>
+<text x="524" y="152" font-size="14" fill="#2b2722" font-weight="700" text-anchor="start">r</text>
+<text x="542" y="151" font-size="11.5" fill="#6b6258" font-weight="normal" text-anchor="start">받는 대로 전달한다</text>
+<rect x="522.0" y="164.0" width="164.0" height="46.0" rx="9" fill="#fbfaf7" stroke="#d9d1c5" stroke-width="1.3"/>
+<rect x="522.0" y="256.0" width="164.0" height="46.0" rx="9" fill="#f1ede6" stroke="#d9d1c5" stroke-width="1.3"/>
+<text x="604" y="191" font-size="12" fill="#2b2722" font-weight="600" text-anchor="middle">애플리케이션</text>
+<text x="594" y="283" font-size="12" fill="#2b2722" font-weight="600" text-anchor="middle">그룹 통신 계층</text>
+<rect x="644" y="268" width="28" height="22" rx="6" fill="#ffffff" stroke="#6b6258" stroke-width="1.3"/>
+<text x="658" y="283.5" font-size="12.5" fill="#2b2722" font-weight="700" text-anchor="middle">m</text>
+<line x1="658" y1="382" x2="658" y2="304" stroke="#2b2722" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="666" y="366" font-size="12" fill="#2b2722" font-weight="700" text-anchor="start">받는다(수신)</text>
+<line x1="658" y1="254" x2="658" y2="212" stroke="#2b2722" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="650" y="238" font-size="12" fill="#2b2722" font-weight="700" text-anchor="end">전달한다</text>
+<rect x="60.0" y="384.0" width="640.0" height="30.0" rx="8" fill="#efeae2" stroke="none" stroke-width="0"/>
+<text x="380" y="404" font-size="12.5" fill="#6b6258" font-weight="600" text-anchor="middle">네트워크</text>
+<text x="56" y="448" font-size="12.5" fill="#2b2722" font-weight="700" text-anchor="start">보낸다(send)</text>
+<text x="206" y="448" font-size="12.5" fill="#2b2722" font-weight="normal" text-anchor="start">애플리케이션이 메시지를 그룹에 보내는 이벤트. 그룹 통신 계층이 멀티캐스트로 내보낸다</text>
+<text x="56" y="472" font-size="12.5" fill="#2b2722" font-weight="700" text-anchor="start">받는다, 수신(receipt)</text>
+<text x="206" y="472" font-size="12.5" fill="#2b2722" font-weight="normal" text-anchor="start">메시지가 네트워크를 거쳐 그룹 통신 계층에 도착하는 이벤트</text>
+<text x="56" y="496" font-size="12.5" fill="#2b2722" font-weight="700" text-anchor="start">전달한다(delivery)</text>
+<text x="206" y="496" font-size="12.5" fill="#2b2722" font-weight="normal" text-anchor="start">그룹 통신 계층이 메시지를 애플리케이션에 넘기는 이벤트</text>
+<text x="56" y="528" font-size="12" fill="#6b6258" font-weight="normal" text-anchor="start">4부 명세는 메시지에 대해 보낸다(send)와 전달한다(deliver)만 이벤트로 다룬다. 수신은 그룹 통신 계층 안에서 일어난다</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5OWIxMDM1Ni1iNzJmLTQyOGUtYjJlOS0yN2MxYjI3ODhmOWYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaI7OLjJV1CaiMd+h33Ig7HkAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjMmI3MzdkNS1jNDY1LTQwYWItYjgwYy1hNGU4ZGQ4YjdlODJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo3XP/qK7aYrpoRAvdaz7fbgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg+L2q7jq3uCegXOpP+HNbjXeITCawDvCSL8ri20QuQh2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKMGD7WFtfjzdQcQLuJYmDcAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIG+xr4cCguAgjM2dmgLbzfC0TnR6mf5TVKVXoAqJJ+zuZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSMTZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjk5YjEwMzU2LWI3MmYtNDI4ZS1iMmU5LTI3YzFiMjc4OGY5Zi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjlkMWVlODAzLTZmN2QtNGRhMS04ZjMwLTQxZWU3YWI0MjcxNHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD4varuOre4J6Bc6k/4c1uNd4hMJrAO8JIvyuLbRC5CHaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggyIwE3TA6mjqL23p+3xD++Q5lugD/OcN9FoKYSV1xS72iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgghYY5IuUSou3MLvrlzhpe+EC3GvdmX5uCOj3fGg8xSjF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQK1OHB6Je7J6+nRWYPkgPgkq3ppFw2fVD5ltx50XmRIZizK0VLgQ11URV7dp+549g+v7pKy2Fvs7dEmBI4LyDKY=</c2pa:manifest></metadata></svg>

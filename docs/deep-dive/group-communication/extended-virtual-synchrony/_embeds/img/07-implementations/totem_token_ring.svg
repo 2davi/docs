@@ -1,0 +1,65 @@
+<svg viewBox="0 0 760 596" xmlns="http://www.w3.org/2000/svg" font-family="'Pretendard Variable', Pretendard, -apple-system, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+<defs>
+  <filter id="soft" x="-8%" y="-8%" width="116%" height="116%">
+    <feDropShadow dx="0" dy="1.5" stdDeviation="2.2" flood-color="#000000" flood-opacity="0.10"/>
+  </filter>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#6b6258"/></marker>
+  <marker id="arrowS" markerWidth="10" markerHeight="10" refX="0.5" refY="4" orient="auto">
+    <path d="M8,0 L0,4 L8,8 Z" fill="#6b6258"/></marker>
+  <marker id="aAllow" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#3f8e70"/></marker>
+  <marker id="aDeny" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#c0584f"/></marker>
+  <marker id="aTerra" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#da7756"/></marker>
+</defs>
+<rect x="13" y="13" width="734" height="570" rx="16" stroke="#e2dcd2" stroke-width="1.5" fill="#fcfbf9" filter="url(#soft)"/>
+<text x="40" y="52" font-size="18.5" fill="#2b2722" font-weight="700" text-anchor="start">토큰 하나가 순서 결정과 장애 감지를 함께 맡는다</text>
+<text x="40" y="72" font-size="12.5" fill="#6b6258" font-weight="normal" text-anchor="start">Totem 단일 링 프로토콜의 토큰 순환. 필드 이름은 Corosync의 struct orf_token을 따랐다</text>
+<path d="M241.6 187.7 L244.2 188.9 L246.8 190.2 L249.4 191.6 L252.0 193.0 L254.5 194.5 L257.0 196.1 L259.4 197.7 L261.8 199.4 L264.2 201.1 L266.5 203.0 L268.7 204.8 L270.9 206.8 L273.1 208.8 L275.2 210.8 L277.2 212.9 L279.2 215.1 L281.2 217.3 L283.0 219.5 L284.9 221.8 L286.6 224.2 L288.3 226.6 L289.9 229.0 L291.5 231.5 L293.0 234.0 L294.4 236.6 L295.8 239.2 L297.1 241.8 L298.3 244.4" fill="none" stroke="#da7756" stroke-width="1.8" marker-end="url(#aTerra)"/>
+<path d="M298.3 335.6 L297.1 338.2 L295.8 340.8 L294.4 343.4 L293.0 346.0 L291.5 348.5 L289.9 351.0 L288.3 353.4 L286.6 355.8 L284.9 358.2 L283.0 360.5 L281.2 362.7 L279.2 364.9 L277.2 367.1 L275.2 369.2 L273.1 371.2 L270.9 373.2 L268.7 375.2 L266.5 377.0 L264.2 378.9 L261.8 380.6 L259.4 382.3 L257.0 383.9 L254.5 385.5 L252.0 387.0 L249.4 388.4 L246.8 389.8 L244.2 391.1 L241.6 392.3" fill="none" stroke="#da7756" stroke-width="1.8" marker-end="url(#aTerra)"/>
+<path d="M150.4 392.3 L147.8 391.1 L145.2 389.8 L142.6 388.4 L140.0 387.0 L137.5 385.5 L135.0 383.9 L132.6 382.3 L130.2 380.6 L127.8 378.9 L125.5 377.0 L123.3 375.2 L121.1 373.2 L118.9 371.2 L116.8 369.2 L114.8 367.1 L112.8 364.9 L110.8 362.7 L109.0 360.5 L107.1 358.2 L105.4 355.8 L103.7 353.4 L102.1 351.0 L100.5 348.5 L99.0 346.0 L97.6 343.4 L96.2 340.8 L94.9 338.2 L93.7 335.6" fill="none" stroke="#da7756" stroke-width="1.8" marker-end="url(#aTerra)"/>
+<path d="M93.7 244.4 L94.9 241.8 L96.2 239.2 L97.6 236.6 L99.0 234.0 L100.5 231.5 L102.1 229.0 L103.7 226.6 L105.4 224.2 L107.1 221.8 L109.0 219.5 L110.8 217.3 L112.8 215.1 L114.8 212.9 L116.8 210.8 L118.9 208.8 L121.1 206.8 L123.3 204.8 L125.5 203.0 L127.8 201.1 L130.2 199.4 L132.6 197.7 L135.0 196.1 L137.5 194.5 L140.0 193.0 L142.6 191.6 L145.2 190.2 L147.8 188.9 L150.4 187.7" fill="none" stroke="#da7756" stroke-width="1.8" marker-end="url(#aTerra)"/>
+<rect x="147.99999999999997" y="161.0" width="96" height="34" rx="8" fill="#ffffff" stroke="#d9d1c5" stroke-width="1.3"/>
+<text x="195.99999999999997" y="183.0" font-size="12.5" fill="#2b2722" font-weight="600" text-anchor="middle">프로세서 1</text>
+<rect x="260.0" y="273.0" width="96" height="34" rx="8" fill="#ffffff" stroke="#d9d1c5" stroke-width="1.3"/>
+<text x="308.0" y="295.0" font-size="12.5" fill="#2b2722" font-weight="600" text-anchor="middle">프로세서 2</text>
+<rect x="148.0" y="385.0" width="96" height="34" rx="8" fill="#ffffff" stroke="#d9d1c5" stroke-width="1.3"/>
+<text x="196.0" y="407.0" font-size="12.5" fill="#2b2722" font-weight="600" text-anchor="middle">프로세서 3</text>
+<rect x="36.0" y="273.0" width="96" height="34" rx="8" fill="#ffffff" stroke="#d9d1c5" stroke-width="1.3"/>
+<text x="84.0" y="295.0" font-size="12.5" fill="#2b2722" font-weight="600" text-anchor="middle">프로세서 4</text>
+<rect x="249.19595949289328" y="180.80404050710666" width="52" height="22" rx="11" fill="#da7756" stroke="#da7756" stroke-width="1"/>
+<text x="275.1959594928933" y="196.80404050710666" font-size="12" fill="#ffffff" font-weight="700" text-anchor="middle">토큰</text>
+<text x="196" y="276" font-size="12" fill="#6b6258" font-weight="normal" text-anchor="middle">토큰을 가진</text>
+<text x="196" y="295" font-size="12" fill="#6b6258" font-weight="normal" text-anchor="middle">프로세서만 메시지를</text>
+<text x="196" y="314" font-size="12" fill="#6b6258" font-weight="normal" text-anchor="middle">멀티캐스트한다</text>
+<rect x="376" y="100" width="344" height="300" rx="12" fill="#ffffff" stroke="#d9d1c5" stroke-width="1.3"/>
+<text x="394" y="126" font-size="14" fill="#2b2722" font-weight="700" text-anchor="start">토큰을 받은 프로세서의 동작</text>
+<text x="394" y="156" font-size="12.5" fill="#da7756" font-weight="700" text-anchor="start">1.</text>
+<text x="416" y="156" font-size="12.5" fill="#2b2722" font-weight="normal" text-anchor="start">seq 다음 번호를 붙여 메시지를 멀티캐스트하고</text>
+<text x="416" y="175" font-size="12.5" fill="#2b2722" font-weight="normal" text-anchor="start">보낸 만큼 seq를 올린다</text>
+<text x="394" y="208" font-size="12.5" fill="#da7756" font-weight="700" text-anchor="start">2.</text>
+<text x="416" y="208" font-size="12.5" fill="#2b2722" font-weight="normal" text-anchor="start">seq까지 받지 못한 메시지가 있으면</text>
+<text x="416" y="227" font-size="12.5" fill="#2b2722" font-weight="normal" text-anchor="start">rtr_list에 넣어 재전송을 요청한다</text>
+<text x="394" y="260" font-size="12.5" fill="#da7756" font-weight="700" text-anchor="start">3.</text>
+<text x="416" y="260" font-size="12.5" fill="#2b2722" font-weight="normal" text-anchor="start">rtr_list의 메시지를 가지고 있으면 다시 보낸다</text>
+<text x="394" y="293" font-size="12.5" fill="#da7756" font-weight="700" text-anchor="start">4.</text>
+<text x="416" y="293" font-size="12.5" fill="#2b2722" font-weight="normal" text-anchor="start">aru로 모든 프로세서가 빠짐없이 받은</text>
+<text x="416" y="312" font-size="12.5" fill="#2b2722" font-weight="normal" text-anchor="start">지점을 판단한다</text>
+<text x="394" y="345" font-size="12.5" fill="#da7756" font-weight="700" text-anchor="start">5.</text>
+<text x="416" y="345" font-size="12.5" fill="#2b2722" font-weight="normal" text-anchor="start">토큰을 링의 다음 프로세서로 넘긴다</text>
+<rect x="56" y="432" width="200" height="104" rx="10" fill="#ffffff" stroke="#d9d1c5" stroke-width="1.3"/>
+<text x="72" y="458" font-size="13.5" fill="#2b2722" font-weight="700" text-anchor="start">합의 전달</text>
+<text x="72" y="482" font-size="12" fill="#2b2722" font-weight="normal" text-anchor="start">seq 순서대로, 앞선 메시지를</text>
+<text x="72" y="501" font-size="12" fill="#2b2722" font-weight="normal" text-anchor="start">모두 받은 뒤 전달한다</text>
+<rect x="280" y="432" width="200" height="104" rx="10" fill="#fbeee8" stroke="#da7756" stroke-width="1.8"/>
+<text x="296" y="458" font-size="13.5" fill="#2b2722" font-weight="700" text-anchor="start">안전 전달</text>
+<text x="296" y="482" font-size="12" fill="#2b2722" font-weight="normal" text-anchor="start">aru로 링 전체가 받았음을</text>
+<text x="296" y="501" font-size="12" fill="#2b2722" font-weight="normal" text-anchor="start">확인한 뒤 전달한다</text>
+<rect x="504" y="432" width="200" height="104" rx="10" fill="#ffffff" stroke="#d9d1c5" stroke-width="1.3"/>
+<text x="520" y="458" font-size="13.5" fill="#2b2722" font-weight="700" text-anchor="start">장애 감지</text>
+<text x="520" y="482" font-size="12" fill="#2b2722" font-weight="normal" text-anchor="start">토큰이 제한 시간 안에 오지</text>
+<text x="520" y="501" font-size="12" fill="#2b2722" font-weight="normal" text-anchor="start">않으면 새 구성을 만든다</text>
+<text x="380" y="566" font-size="12" fill="#6b6258" font-weight="normal" text-anchor="middle">Corosync 기본값: token 3000ms, window_size 50, max_messages 17</text>
+</svg>

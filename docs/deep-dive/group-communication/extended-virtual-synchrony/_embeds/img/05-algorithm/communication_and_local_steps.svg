@@ -1,0 +1,96 @@
+<svg viewBox="0 0 760 442" xmlns="http://www.w3.org/2000/svg" font-family="'Pretendard Variable', Pretendard, -apple-system, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+  <filter id="soft" x="-8%" y="-8%" width="116%" height="116%">
+    <feDropShadow dx="0" dy="1.5" stdDeviation="2.2" flood-color="#000000" flood-opacity="0.10"/>
+  </filter>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#6b6258"/></marker>
+  <marker id="arrowS" markerWidth="10" markerHeight="10" refX="0.5" refY="4" orient="auto">
+    <path d="M8,0 L0,4 L8,8 Z" fill="#6b6258"/></marker>
+  <marker id="aAllow" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#3f8e70"/></marker>
+  <marker id="aDeny" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#c0584f"/></marker>
+  <marker id="aTerra" markerWidth="10" markerHeight="10" refX="7.5" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#da7756"/></marker>
+</defs>
+<rect x="13" y="13" width="734" height="416" rx="16" stroke="#e2dcd2" stroke-width="1.5" fill="#fcfbf9" filter="url(#soft)"/>
+<text x="40" y="52" font-size="18.5" fill="#2b2722" font-weight="700" text-anchor="start">같은 정보에 같은 규칙을 쓰면 같은 전달 순서가 나온다</text>
+<text x="40" y="72" font-size="12.5" fill="#6b6258" font-weight="normal" text-anchor="start">전이 구성을 이룰 q와 r. 단계 3~5는 서로 통신하고, 단계 6은 각자 로컬에서 원자적으로 수행한다</text>
+<defs>
+  <marker id="mMd" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="0" refY="4.5" orient="auto">
+    <path d="M0,0 L10,4.5 L0,9 Z" fill="#6b6258"/></marker>
+  <marker id="mHv" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="0" refY="6" orient="auto">
+    <path d="M0,0 L13,6 L0,12 Z" fill="#da7756"/></marker>
+</defs>
+<rect x="110.0" y="128.0" width="196.0" height="166.0" rx="12" fill="#f1ede6" stroke="none" stroke-width="0"/>
+<text x="208" y="112" font-size="12.5" fill="#6b6258" font-weight="600" text-anchor="middle">단계 3~5 · 통신</text>
+<text x="516" y="112" font-size="12.5" fill="#6b6258" font-weight="600" text-anchor="middle">단계 6 · 로컬 원자적 동작</text>
+<line x1="96" y1="172" x2="322" y2="172" stroke="#c9c0b4" stroke-width="1.4"/>
+<line x1="96" y1="262" x2="322" y2="262" stroke="#c9c0b4" stroke-width="1.4"/>
+<line x1="132" y1="179" x2="158" y2="253" stroke="#6b6258" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="172" y1="255" x2="198" y2="181" stroke="#6b6258" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="220" y1="179" x2="246" y2="253" stroke="#6b6258" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="260" y1="255" x2="286" y2="181" stroke="#6b6258" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="158" y="150" font-size="11.5" fill="#6b6258" font-weight="normal" text-anchor="middle">정보 교환</text>
+<text x="246" y="150" font-size="11.5" fill="#6b6258" font-weight="normal" text-anchor="middle">재브로드캐스트</text>
+<text x="208" y="312" font-size="12" fill="#6b6258" font-weight="normal" text-anchor="middle">q와 r이 같은 메시지와 정보를 갖는다</text>
+<rect x="322.0" y="150.0" width="116.0" height="44.0" rx="9" fill="#ffffff" stroke="none" stroke-width="0"/>
+<path d="M322 150 H429" fill="none" stroke="#6b6258" stroke-width="1.3"/>
+<path d="M429 150 Q438 150 438 159" fill="none" stroke="#6b6258" stroke-width="1.3"/>
+<path d="M438 159 V185" fill="none" stroke="#6b6258" stroke-width="1.3"/>
+<path d="M438 185 Q438 194 429 194" fill="none" stroke="#6b6258" stroke-width="1.3"/>
+<path d="M429 194 H322" fill="none" stroke="#6b6258" stroke-width="1.3"/>
+<rect x="466.0" y="150.0" width="112.0" height="44.0" rx="9" fill="#fbeee8" stroke="#da7756" stroke-width="1.8"/>
+<rect x="606.0" y="150.0" width="104.0" height="44.0" rx="9" fill="#ffffff" stroke="#6b6258" stroke-width="1.3"/>
+<line x1="438" y1="172" x2="466" y2="172" stroke="#c9c0b4" stroke-width="1.4"/>
+<line x1="578" y1="172" x2="606" y2="172" stroke="#c9c0b4" stroke-width="1.4"/>
+<circle cx="452" cy="172" r="5" fill="#6b6258"/>
+<circle cx="592" cy="172" r="5" fill="#6b6258"/>
+<rect x="361.0" y="160.0" width="46.0" height="24.0" rx="7" fill="#ffffff" stroke="#6b6258" stroke-width="1.3"/>
+<text x="384" y="176.5" font-size="12" fill="#2b2722" font-weight="700" text-anchor="middle">6.b</text>
+<rect x="499.0" y="160.0" width="46.0" height="24.0" rx="7" fill="#fbeee8" stroke="#da7756" stroke-width="1.3"/>
+<text x="522" y="176.5" font-size="12" fill="#2b2722" font-weight="700" text-anchor="middle">6.d</text>
+<rect x="322.0" y="240.0" width="116.0" height="44.0" rx="9" fill="#ffffff" stroke="none" stroke-width="0"/>
+<path d="M322 240 H429" fill="none" stroke="#6b6258" stroke-width="1.3"/>
+<path d="M429 240 Q438 240 438 249" fill="none" stroke="#6b6258" stroke-width="1.3"/>
+<path d="M438 249 V275" fill="none" stroke="#6b6258" stroke-width="1.3"/>
+<path d="M438 275 Q438 284 429 284" fill="none" stroke="#6b6258" stroke-width="1.3"/>
+<path d="M429 284 H322" fill="none" stroke="#6b6258" stroke-width="1.3"/>
+<rect x="466.0" y="240.0" width="112.0" height="44.0" rx="9" fill="#fbeee8" stroke="#da7756" stroke-width="1.8"/>
+<rect x="606.0" y="240.0" width="104.0" height="44.0" rx="9" fill="#ffffff" stroke="#6b6258" stroke-width="1.3"/>
+<line x1="438" y1="262" x2="466" y2="262" stroke="#c9c0b4" stroke-width="1.4"/>
+<line x1="578" y1="262" x2="606" y2="262" stroke="#c9c0b4" stroke-width="1.4"/>
+<circle cx="452" cy="262" r="5" fill="#6b6258"/>
+<circle cx="592" cy="262" r="5" fill="#6b6258"/>
+<rect x="361.0" y="250.0" width="46.0" height="24.0" rx="7" fill="#ffffff" stroke="#6b6258" stroke-width="1.3"/>
+<text x="384" y="266.5" font-size="12" fill="#2b2722" font-weight="700" text-anchor="middle">6.b</text>
+<rect x="499.0" y="250.0" width="46.0" height="24.0" rx="7" fill="#fbeee8" stroke="#da7756" stroke-width="1.3"/>
+<text x="522" y="266.5" font-size="12" fill="#2b2722" font-weight="700" text-anchor="middle">6.d</text>
+<text x="326" y="142" font-size="11.5" fill="#6b6258" font-weight="normal" text-anchor="start">직전 정규 구성</text>
+<text x="470" y="142" font-size="11.5" fill="#6b6258" font-weight="normal" text-anchor="start">전이 구성</text>
+<text x="610" y="142" font-size="11.5" fill="#6b6258" font-weight="normal" text-anchor="start">새 정규 구성</text>
+<text x="452" y="158" font-size="12" fill="#2b2722" font-weight="700" text-anchor="middle">6.c</text>
+<text x="592" y="158" font-size="12" fill="#2b2722" font-weight="700" text-anchor="middle">6.e</text>
+<text x="516" y="222" font-size="12" fill="#6b6258" font-weight="normal" text-anchor="middle">통신 없이 각자 수행</text>
+<text x="516" y="312" font-size="12" fill="#6b6258" font-weight="normal" text-anchor="middle">q와 r의 전달 순서가 같다(논리적 추론)</text>
+<text x="74" y="177" font-size="14" fill="#2b2722" font-weight="700" text-anchor="middle">q</text>
+<text x="74" y="267" font-size="14" fill="#2b2722" font-weight="700" text-anchor="middle">r</text>
+<text x="56" y="350" font-size="12.5" fill="#2b2722" font-weight="700" text-anchor="start">6.b</text>
+<text x="88" y="350" font-size="12.5" fill="#2b2722" font-weight="normal" text-anchor="start">직전 정규 구성에서 안전했던 메시지를 전달</text>
+<text x="424" y="350" font-size="12.5" fill="#2b2722" font-weight="700" text-anchor="start">6.c</text>
+<text x="456" y="350" font-size="12.5" fill="#2b2722" font-weight="normal" text-anchor="start">구성 변경: 전이 구성 시작</text>
+<text x="56" y="374" font-size="12.5" fill="#2b2722" font-weight="700" text-anchor="start">6.d</text>
+<text x="88" y="374" font-size="12.5" fill="#2b2722" font-weight="normal" text-anchor="start">전이 구성에서 확정할 수 있는 남은 메시지를 전달</text>
+<text x="424" y="374" font-size="12.5" fill="#2b2722" font-weight="700" text-anchor="start">6.e</text>
+<text x="456" y="374" font-size="12.5" fill="#2b2722" font-weight="normal" text-anchor="start">구성 변경: 새 정규 구성 시작</text>
+<rect x="56.0" y="400.0" width="34.0" height="16.0" rx="5" fill="#f1ede6" stroke="none" stroke-width="0"/>
+<text x="98" y="413" font-size="12" fill="#6b6258" font-weight="normal" text-anchor="start">다른 프로세스와 통신하는 단계</text>
+<rect x="287.0" y="400.0" width="34.0" height="16.0" rx="5" fill="#ffffff" stroke="#6b6258" stroke-width="1.3"/>
+<text x="328.96000000000004" y="413" font-size="12" fill="#6b6258" font-weight="normal" text-anchor="start">정규 구성</text>
+<rect x="405.4" y="400.0" width="34.0" height="16.0" rx="5" fill="#fbeee8" stroke="#da7756" stroke-width="1.8"/>
+<text x="447.36" y="413" font-size="12" fill="#6b6258" font-weight="normal" text-anchor="start">전이 구성</text>
+<line x1="523.76" y1="408" x2="557.76" y2="408" stroke="#c9c0b4" stroke-width="1.4"/>
+<circle cx="540.76" cy="408" r="5" fill="#6b6258"/>
+<text x="565.76" y="413" font-size="12" fill="#6b6258" font-weight="normal" text-anchor="start">구성 변경 메시지 전달</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo4YmNiNDA1MS04ZGNhLTRiNzEtODUxZC01Mjg1Y2I1NzQ3YzEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaEYBnx+ZECPRspIJ9MDL1QgAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkMDUzYTQ4Yy1lNzAzLTRkZDQtYjIyZi02NDgyYWU0NzcxYjdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNolyKjL75MNQmtfpzjUHq5xQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggosnNUw2hfiNyJmTWukTKBOZz9esfEYyslAdNkpev+kmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFe8eAwNIBdr1NrJUAqtv4wAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIEO7j8zNE05hyqMouy8RxcifIk/chuO/i3gKPiUz9t5OZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSR4Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjhiY2I0MDUxLThkY2EtNGI3MS04NTFkLTUyODVjYjU3NDdjMS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjNjZDE5ZWE3LTBlMjEtNGZkYS1hNDgwLTE2MjU0NmJkMmMwOHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCiyc1TDaF+I3ImZNa6RMoE5nP16x8RjKyUB02Sl6/6SaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg8LkPiqKFxydskwuDL1LV/mgEc/lxUKA1KTsf2yeZIzmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggjDcizGfL648HZROZynjlotPYqrwAGjPeyX/y/595ox50Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJus+YEoHR/zNXCouqaKO1wHipjai3VqHiIRUFxS+zfQhRlupyn4tdhW0a9GgPN+xpxVxg55LT922/PIPDgjRTU=</c2pa:manifest></metadata></svg>

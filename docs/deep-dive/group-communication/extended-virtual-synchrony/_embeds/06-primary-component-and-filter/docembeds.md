@@ -1,0 +1,6 @@
+# virtual-synchrony-filter
+
+1. Upon receiving a configuration change message for a transitional configuration $trans_{p}(c)$, mask this event and transform all $deliver_{p}(m,trans_{p}(c))$ events into $deliver_{p}(m,reg_{p}(c))$ events until the next $deliver\_config$ event for a regular configuration is received.
+2. Upon receiving a configuration change message for a regular configuration that is not a primary component, block, $i.e.$ don't accept any messages from the application for sending and discard any messages or configuration changes received until this process becomes a member of the primary component.
+3. For a process in the primary component, upon receiving a configuration change message for a regular configuration that is a primary component and that merges a non-primary component containing several processes into the primary component, split the delivery of the single configuration change message into multiple events each of which merges one process at a time into the primary component in a deterministic order (such as lexicographical order).
+4. For a process in a non-primary component, upon receiving a configuration change message for a regular configuration that is a primary component, merge the processes in the non-primary component into the primary component, generating configuration change events as required in Rule 3.
